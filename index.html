@@ -496,12 +496,17 @@ const CONFIG = [
     { nombre: "StocKey Central",    sub: "Grifols",              tipo: "web",       icono: "cabinet",color: "indigo",   logo: LOGOS.stockey, url: "https://xvistockey/StocKey-Central/grifols/ARQ_Default_Login-flow?execution=e1s1" },
     { nombre: "CLINUS",             sub: "B. Braun",             tipo: "web",       icono: "ivbag",  color: "verde",    logo: LOGOS.braun, url: "http://hpchv651s:8080/clinus/login.do" },
     { nombre: "Fórmula magistral",  sub: "Programa instalado",   tipo: "programa",  icono: "flask",  color: "verde",    ruta: "" },
+    { nombre: "Correo SERGAS",      sub: "Corporativo",          tipo: "web",       icono: "mail",   color: "azul",     url: "" },
   ]},
   { grupo: "Carpetas", sub: "Se copia la ruta", columna: "der", items: [
     { nombre: "DORAL Residencia",   sub: "S:",         tipo: "carpeta", icono: "home",       color: "naranja",  ruta: "S:\\DORAL RESIDENCIA" },
     { nombre: "Luis",               sub: "H:\\Luis",     tipo: "carpeta", icono: "folder",     color: "azul",     ruta: "H:\\Luis" },
     { nombre: "Carpeta personal",   sub: "P:",         tipo: "carpeta", icono: "folderUser", color: "turquesa", ruta: "P:\\" },
-    { nombre: "Dípticos",           sub: "Información",tipo: "carpeta", icono: "brochure",   color: "rosa",     ruta: "" },
+    { nombre: "Claude Doral",       sub: "DORAL › 13_IA", tipo: "carpeta", icono: "sparkle", color: "naranja", ruta: "S:\\DORAL RESIDENCIA\\13_IA\\Claude Doral" },
+    { nombre: "Dípticos General",   sub: "Pacientes externos", tipo: "carpeta", icono: "brochure", color: "rosa",   ruta: "S:\\PACIENTES EXTERNOS\\HOJAS INFORMACIÓN MEDICAMENTOS" },
+    { nombre: "Dípticos Citos",     sub: "Citostáticos",  tipo: "carpeta", icono: "brochure",   color: "morado",   ruta: "S:\\CITOSTÁTICOS\\CONSULTAS EXTERNAS\\DÍPTICOS" },
+    { nombre: "Pedidos varios",     sub: "Archivo .odt",  tipo: "carpeta", icono: "doc",        color: "azul",     ruta: "H:\\Luis\\ÚTILES\\PEDIDOS VARIOS luis2.odt" },
+    { nombre: "Guías",              sub: "H:\\…\\ÚTILES", tipo: "carpeta", icono: "book",    color: "verde",    ruta: "H:\\Luis\\ÚTILES\\GUIAS" },
     { nombre: "Informes SOLES",     sub: "",           tipo: "carpeta", icono: "chart",      color: "rojo",     ruta: "" },
   ]},
   { grupo: "Nutrición", sub: "Consulta", columna: "der", items: [
@@ -520,7 +525,7 @@ const CONFIG = [
   ]},
   { grupo: "Consulta", sub: "Referencias", columna: "izq", items: [
     { nombre: "Micromedex", sub: "Fármacos",       tipo: "web", icono: "globe",  color: "indigo",   url: "https://www.micromedexsolutions.com/micromedex2/librarian" },
-    { nombre: "UpToDate",   sub: "Clínica",        tipo: "web", icono: "book",   color: "verde",    url: "https://www-uptodate-com.mergullador.sergas.es/contents/search" },
+    { nombre: "UpToDate",   sub: "Clínica",        tipo: "web", icono: "book",   color: "verde",    logo: "https://www.google.com/s2/favicons?domain=uptodate.com&sz=128", url: "https://www-uptodate-com.mergullador.sergas.es/contents/search" },
     { nombre: "Stabilis",   sub: "Estabilidad",    tipo: "web", icono: "drop",   color: "menta",    url: "https://www.stabilis.org" },
     { nombre: "CIMA",       sub: "AEMPS",          tipo: "web", icono: "shield", color: "azul",     url: "https://cima.aemps.es" },
     { nombre: "BIFIMED",    sub: "Financiación",   tipo: "web", icono: "euro",   color: "amarillo", url: "https://www.sanidad.gob.es/profesionales/medicamentos.do" },
@@ -546,7 +551,6 @@ const CONFIG = [
     { nombre: "Webs farmacia",      sub: "Lanzador",              tipo: "web", icono: "grid",    color: "morado",   logo: false, url: "" },
   ]},
   { grupo: "Correo, agenda y archivos", sub: "", columna: "der", items: [
-    { nombre: "Correo SERGAS", sub: "Corporativo",  tipo: "web", icono: "mail",  color: "azul",  url: "" },
     { nombre: "Calendar",      sub: "Google",       tipo: "web", icono: "calendar", color: "azul", logo: "https://ssl.gstatic.com/images/branding/product/2x/calendar_2020q4_48dp.png", url: "https://calendar.google.com" },
     { nombre: "Gmail",         sub: "Personal",     tipo: "web", icono: "mail",  color: "rojo",  logo: "https://ssl.gstatic.com/images/branding/product/2x/gmail_2020q4_48dp.png", url: "https://mail.google.com" },
     { nombre: "Drive",         sub: "Google",       tipo: "web", icono: "cloud", color: "verde", logo: "https://ssl.gstatic.com/images/branding/product/2x/drive_2020q4_48dp.png", url: "https://drive.google.com" },
